@@ -1,4 +1,9 @@
 # Classification and Detection of Padang Dishes Using SAM Segmentation and EfficientNet-B0
+## Anggota Kelompok 3 :
+535250061 Lulu Lydia Andrean
+535250088 Aurelian Alfreda
+535250089 Marcello Kwandinata
+535250119 Marchella Yonansyah
 
 ## Project Description
 
